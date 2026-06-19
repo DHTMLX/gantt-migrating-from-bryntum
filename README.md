@@ -9,7 +9,6 @@ This repository contains only the demo application code and configuration for in
 
 The accompanying guide is:
 
-- In this repository: [migration-guide.md](migration-guide.md)
 - Tutorial in the documentation: [Migrating from Bryntum to DHTMLX Gantt Tutorial](https://docs.dhtmlx.com/gantt/migrating/from-bryntum/)
 
 ## Licenses
