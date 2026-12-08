@@ -1,4 +1,4 @@
-import { Gantt, ProjectModel } from './gantt.module.js';
+import { Gantt, ProjectModel } from '@bryntum/gantt-community';
 
 const project = new ProjectModel({
   taskStore: {

@@ -4,12 +4,11 @@ This is a demo application showcasing Bryntum Gantt chart with a Node.js/Express
 
 ## Quick Start
 
-1. Install Bryntum Gantt npm package (see [Installation](#installation) section)
-2. Run `npm install`
-3. Set up MySQL database using `setup.sql` file
-4. Create `.env` file with your database credentials
-5. Run `npm start`
-6. Open `http://localhost:1337` in your browser
+1. Run `npm install` (see [Installation](#installation) section)
+2. Set up MySQL database using `setup.sql` file
+3. Create `.env` file with your database credentials
+4. Run `npm start`
+5. Open `http://localhost:1337` in your browser
 
 ## Prerequisites
 
@@ -22,19 +21,15 @@ Before running this project, ensure you have the following installed:
 
 ## Installation
 
-### Step 1: Install Bryntum Gantt
+This demo uses the **Community** tier of Bryntum Gantt (`@bryntum/gantt-community`), which is free and MIT-licensed. Since version 8.0, Bryntum publishes Bryntum Gantt on the public npm registry in three tiers:
 
-**Important Note:** This demo uses the **Bryntum Gantt Trial** package (`@bryntum/gantt-trial`). We use the trial package because the licensed `@bryntum/gantt` is distributed via Bryntum's private npm registry and requires a valid license and registry access.
+- `@bryntum/gantt-community` - the free feature set
+- `@bryntum/gantt-core` - Community plus the licensed Core features
+- `@bryntum/gantt-enterprise` - every feature
 
-If you want to use the licensed `@bryntum/gantt` package instead, follow Bryntum's instructions:
+The Core and Enterprise tiers are commercial. To check which tier holds a feature, see Bryntum's [feature availability guide](https://bryntum.com/docs/guide/Gantt/basics/feature-availability).
 
-- [Access to npm registry](https://bryntum.com/products/gantt/docs/guide/Gantt/quick-start/javascript-npm#access-to-npm-registry)
-- [Install component](https://bryntum.com/products/gantt/docs/guide/Gantt/quick-start/javascript-npm#install-component)
-- [vanilla JavaScript with npm set-up guide](https://bryntum.com/products/gantt/docs/guide/Gantt/quick-start/javascript-npm).
-
-### Step 2: Install Project Dependencies
-
-After configuring Bryntum npm access, install the remaining dependencies:
+Install the project dependencies:
 
 ```bash
 npm install
@@ -42,11 +37,14 @@ npm install
 
 This will install:
 
+- `@bryntum/gantt-community` - Bryntum Gantt and the Bryntum packages it is built on
 - `express` - Web server framework
 - `mysql2` - MySQL database driver
 - `body-parser` - Request body parsing middleware
 - `dotenv` - Environment variables management
 - `nodemon` - Development server with auto-reload
+
+The app has no build step. `server.js` serves the Bryntum packages from `node_modules/@bryntum` at `/bryntum`, and the import map in `public/index.html` resolves the `@bryntum/...` imports to these files.
 
 ## Database Setup
 
