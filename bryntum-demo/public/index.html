@@ -4,10 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bryntum Gantt Demo</title>
-    <link rel="stylesheet" href="./gantt.css" />
-    <link rel="stylesheet" href="./svalbard-light.css" data-bryntum-theme />
-    <link rel="stylesheet" type="text/css" href="./fontawesome/css/fontawesome.css" />
-    <link rel="stylesheet" type="text/css" href="./fontawesome/css/solid.css" />
+    <link rel="stylesheet" href="/bryntum/gantt-community/gantt.css" />
+    <link rel="stylesheet" href="/bryntum/gantt-community/svalbard-light.css" data-bryntum-theme />
+    <link rel="stylesheet" type="text/css" href="/bryntum/core-community/fontawesome/css/fontawesome.css" />
+    <link rel="stylesheet" type="text/css" href="/bryntum/core-community/fontawesome/css/solid.css" />
+
+    <!-- Resolve the Bryntum package imports to the files that server.js serves from node_modules -->
+    <script type="importmap">
+      {
+        "imports": {
+          "@bryntum/gantt-community": "/bryntum/gantt-community/entry.js",
+          "@bryntum/": "/bryntum/"
+        }
+      }
+    </script>
 
     <style>
       html {

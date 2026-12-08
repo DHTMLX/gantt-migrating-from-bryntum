@@ -9,7 +9,7 @@ const app = express();
 const __dirname = import.meta.dirname;
 
 app.use(express.static(path.join(__dirname, 'public')));
-app.use(express.static(path.join(__dirname, '/node_modules/@bryntum/gantt')));
+app.use('/bryntum', express.static(path.join(__dirname, 'node_modules/@bryntum')));
 
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(bodyParser.json());
